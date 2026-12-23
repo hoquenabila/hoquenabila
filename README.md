@@ -182,11 +182,15 @@ Python · Pandas · NumPy
 
 ## 📈 Contribution Activity
 
-<div align="center">
+<h2 align="center">📊 Contribution Activity</h2>
 
-[![Nabila's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hoquenabila&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=60A5FA&line=A78BFA&point=FFFFFF)](https://github.com/hoquenabila)
-
-</div>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hoquenabila&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=60A5FA&line=A78BFA&point=FFFFFF"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
+</p>
 
 ---
 
