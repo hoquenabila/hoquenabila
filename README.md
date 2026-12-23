@@ -194,11 +194,11 @@ Python · Pandas · NumPy
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
+<h2 align="center">🏆 GitHub Trophies</h2>
 
-<img src="https://github-profile-trophy.vercel.app/?username=hoquenabila&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-
-</div>
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=hoquenabila&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+</p>
 
 ---
 
