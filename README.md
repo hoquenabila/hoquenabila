@@ -166,6 +166,8 @@ Python · Pandas · NumPy
 
 ---
 
+<!-- ================= CONTRIBUTION STREAK ================= -->
+
 ## 🔥 Contribution Streak
 
 <div align="center">
@@ -176,11 +178,25 @@ Python · Pandas · NumPy
 
 ---
 
-## 🐍 Contribution Activity
+<!-- ================= ACTIVITY GRAPH ================= -->
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hoquenabila/hoquenabila/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+[![Nabila's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hoquenabila&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=60A5FA&line=A78BFA&point=FFFFFF)](https://github.com/hoquenabila)
+
+</div>
+
+---
+
+<!-- ================= GITHUB TROPHIES ================= -->
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=hoquenabila&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
 
 </div>
 
@@ -211,6 +227,8 @@ Python · Pandas · NumPy
 </div>
 
 ---
+
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
